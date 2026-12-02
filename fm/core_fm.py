@@ -1,4 +1,5 @@
 from .netlist import Netlist, balance_range
+from .start import random_balanced_start
 
 def side_counts (nl, side):
 
@@ -93,4 +94,22 @@ def fm_pass(nl,side):
         c = moves[i]
         side[c] = 1 - side[c]
     return side, cuts, kept 
-    
+
+
+
+
+def fm_partition(nl, starts, rng):
+    best_side = None
+    best_history = None
+    for i in range(starts):
+        side = random_balanced_start(nl, rng)
+        history = [cut_size(nl, side)]
+        while True:
+            side, cuts, kept = fm_pass(nl, side)
+            history.append(cuts[kept])
+            if history[-1] >= history[-2]:
+                break
+        if best_side is None or history[-1] < best_history[-1]:
+            best_side = side
+            best_history = history
+    return best_side, best_history
