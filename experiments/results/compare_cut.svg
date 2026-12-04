@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="sans-serif">
+<title>Cut vs netlist size (generated netlists, mean over seeds)</title>
+<rect width="760" height="440" fill="white"/>
+<text x="70" y="32" font-size="18" font-weight="bold">Cut vs netlist size (generated netlists, mean over seeds)</text>
+<line x1="70" y1="380" x2="730" y2="380" stroke="#444"/>
+<line x1="70" y1="60" x2="70" y2="380" stroke="#444"/>
+<text x="400.0" y="425" font-size="13" text-anchor="middle">cells</text>
+<text x="18" y="220.0" font-size="13" text-anchor="middle" transform="rotate(-90 18 220.0)">cut</text>
+<line x1="70" y1="380.0" x2="730" y2="380.0" stroke="#ddd"/>
+<text x="62" y="384.0" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="316.0" x2="730" y2="316.0" stroke="#ddd"/>
+<text x="62" y="320.0" font-size="12" text-anchor="end">30</text>
+<line x1="70" y1="252.0" x2="730" y2="252.0" stroke="#ddd"/>
+<text x="62" y="256.0" font-size="12" text-anchor="end">60</text>
+<line x1="70" y1="188.0" x2="730" y2="188.0" stroke="#ddd"/>
+<text x="62" y="192.0" font-size="12" text-anchor="end">90</text>
+<line x1="70" y1="124.0" x2="730" y2="124.0" stroke="#ddd"/>
+<text x="62" y="128.0" font-size="12" text-anchor="end">120</text>
+<line x1="70" y1="60.0" x2="730" y2="60.0" stroke="#ddd"/>
+<text x="62" y="64.0" font-size="12" text-anchor="end">150</text>
+<text x="70.0" y="398" font-size="12" text-anchor="middle">100</text>
+<text x="122.1" y="398" font-size="12" text-anchor="middle">250</text>
+<text x="208.9" y="398" font-size="12" text-anchor="middle">500</text>
+<text x="382.6" y="398" font-size="12" text-anchor="middle">1000</text>
+<text x="730.0" y="398" font-size="12" text-anchor="middle">2000</text>
+<polyline points="70.0,353.0 122.1,354.4 208.9,322.4 382.6,245.6 730.0,106.2" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="70.0" cy="353.0" r="3.5" fill="#534AB7"/>
+<circle cx="122.1" cy="354.4" r="3.5" fill="#534AB7"/>
+<circle cx="208.9" cy="322.4" r="3.5" fill="#534AB7"/>
+<circle cx="382.6" cy="245.6" r="3.5" fill="#534AB7"/>
+<circle cx="730.0" cy="106.2" r="3.5" fill="#534AB7"/>
+<line x1="560" y1="78" x2="585" y2="78" stroke="#534AB7" stroke-width="3"/>
+<text x="592" y="82" font-size="12">FM, 1 start</text>
+<polyline points="70.0,354.4 122.1,362.9 208.9,368.6 382.6,299.6" fill="none" stroke="#0F6E56" stroke-width="2.5"/>
+<circle cx="70.0" cy="354.4" r="3.5" fill="#0F6E56"/>
+<circle cx="122.1" cy="362.9" r="3.5" fill="#0F6E56"/>
+<circle cx="208.9" cy="368.6" r="3.5" fill="#0F6E56"/>
+<circle cx="382.6" cy="299.6" r="3.5" fill="#0F6E56"/>
+<line x1="560" y1="96" x2="585" y2="96" stroke="#0F6E56" stroke-width="3"/>
+<text x="592" y="100" font-size="12">FM, 10 starts</text>
+<polyline points="70.0,354.4 122.1,355.1 208.9,318.8 382.6,299.6 730.0,222.8" fill="none" stroke="#D85A30" stroke-width="2.5"/>
+<circle cx="70.0" cy="354.4" r="3.5" fill="#D85A30"/>
+<circle cx="122.1" cy="355.1" r="3.5" fill="#D85A30"/>
+<circle cx="208.9" cy="318.8" r="3.5" fill="#D85A30"/>
+<circle cx="382.6" cy="299.6" r="3.5" fill="#D85A30"/>
+<circle cx="730.0" cy="222.8" r="3.5" fill="#D85A30"/>
+<line x1="560" y1="114" x2="585" y2="114" stroke="#D85A30" stroke-width="3"/>
+<text x="592" y="118" font-size="12">SA, 1 run</text>
+<polyline points="70.0,354.4 122.1,362.9 208.9,365.1 382.6,331.6 730.0,271.9" fill="none" stroke="#185FA5" stroke-width="2.5"/>
+<circle cx="70.0" cy="354.4" r="3.5" fill="#185FA5"/>
+<circle cx="122.1" cy="362.9" r="3.5" fill="#185FA5"/>
+<circle cx="208.9" cy="365.1" r="3.5" fill="#185FA5"/>
+<circle cx="382.6" cy="331.6" r="3.5" fill="#185FA5"/>
+<circle cx="730.0" cy="271.9" r="3.5" fill="#185FA5"/>
+<line x1="560" y1="132" x2="585" y2="132" stroke="#185FA5" stroke-width="3"/>
+<text x="592" y="136" font-size="12">SA, 10 runs</text>
+</svg>
