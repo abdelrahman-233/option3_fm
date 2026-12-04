@@ -1,0 +1,25 @@
+== Item 1: cut after every move of one pass (part40, first random start) ==
+start cut 51, 40 moves, lowest cut 12 after 16 moves (kept prefix)
+cut after every move: [51, 47, 43, 39, 36, 32, 26, 25, 22, 22, 18, 17, 15, 15, 13, 13, 12, 12, 15, 17, 18, 22, 26, 30, 33, 37, 39, 40, 41, 40, 43, 45, 46, 46, 44, 49, 43, 47, 49, 51, 51]
+
+== Item 2: cut after each pass of one run (same start) ==
+history (pass 0 = random start): [51, 12, 5, 5]
+3 passes; the last pass gave no improvement, so the run stopped
+
+== Item 3: 20 random balanced starts (seed 1) ==
+final cut per start: [5, 6, 7, 7, 7, 7, 5, 5, 7, 7, 6, 5, 6, 6, 5, 7, 5, 7, 6, 5]
+best 5, median 6, worst 7
+passes per start: [3, 3, 3, 3, 2, 3, 2, 3, 2, 2, 2, 2, 2, 3, 2, 3, 2, 2, 2, 2]
+run time: 0.030 s for all 20 starts, 1.5 ms per start on average
+reference cut 5, bound 6: the best start meets the reference; 12 of 20 starts alone would pass the bound
+
+== Item 4: graph (clique) model vs hypergraph ==
+-- part40: 40 cells, 89 nets -> 328 graph edges --
+hypergraph FM, cut nets per start: best 5, median 6, worst 7
+graph FM, cut nets per start:      best 5, median 6, worst 7
+graph FM, best start by edge cut: 10 edges cut, which is 5 nets cut (hypergraph FM returns 5)
+
+-- generated 200 cells: 200 cells, 264 nets -> 1323 graph edges --
+hypergraph FM, cut nets per start: best 12, median 15.5, worst 18
+graph FM, cut nets per start:      best 12, median 16.5, worst 30
+graph FM, best start by edge cut: 37 edges cut, which is 14 nets cut (hypergraph FM returns 12)

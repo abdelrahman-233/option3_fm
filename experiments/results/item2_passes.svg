@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="sans-serif">
+<title>part40: cut after each pass of one run</title>
+<rect width="760" height="440" fill="white"/>
+<text x="70" y="32" font-size="18" font-weight="bold">part40: cut after each pass of one run</text>
+<line x1="70" y1="380" x2="730" y2="380" stroke="#444"/>
+<line x1="70" y1="60" x2="70" y2="380" stroke="#444"/>
+<text x="400.0" y="425" font-size="13" text-anchor="middle">pass (0 = random start)</text>
+<text x="18" y="220.0" font-size="13" text-anchor="middle" transform="rotate(-90 18 220.0)">cut</text>
+<line x1="70" y1="380.0" x2="730" y2="380.0" stroke="#ddd"/>
+<text x="62" y="384.0" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="316.0" x2="730" y2="316.0" stroke="#ddd"/>
+<text x="62" y="320.0" font-size="12" text-anchor="end">12</text>
+<line x1="70" y1="252.0" x2="730" y2="252.0" stroke="#ddd"/>
+<text x="62" y="256.0" font-size="12" text-anchor="end">24</text>
+<line x1="70" y1="188.0" x2="730" y2="188.0" stroke="#ddd"/>
+<text x="62" y="192.0" font-size="12" text-anchor="end">36</text>
+<line x1="70" y1="124.0" x2="730" y2="124.0" stroke="#ddd"/>
+<text x="62" y="128.0" font-size="12" text-anchor="end">48</text>
+<line x1="70" y1="60.0" x2="730" y2="60.0" stroke="#ddd"/>
+<text x="62" y="64.0" font-size="12" text-anchor="end">60</text>
+<text x="730" y="52" font-size="12" text-anchor="end" fill="#555">the run stops when a pass no longer lowers the cut</text>
+<text x="70.0" y="398" font-size="12" text-anchor="middle">0</text>
+<text x="290.0" y="398" font-size="12" text-anchor="middle">1</text>
+<text x="510.0" y="398" font-size="12" text-anchor="middle">2</text>
+<text x="730.0" y="398" font-size="12" text-anchor="middle">3</text>
+<polyline points="70.0,108.0 290.0,316.0 510.0,353.3 730.0,353.3" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="70.0" cy="108.0" r="3.5" fill="#534AB7"/>
+<circle cx="290.0" cy="316.0" r="3.5" fill="#534AB7"/>
+<circle cx="510.0" cy="353.3" r="3.5" fill="#534AB7"/>
+<circle cx="730.0" cy="353.3" r="3.5" fill="#534AB7"/>
+</svg>
