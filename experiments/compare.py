@@ -30,6 +30,7 @@ from fm.netlist import balance_range, parse      # noqa: E402
 import svgplot                                   # noqa: E402
 from gen_netlist import generate                 # noqa: E402
 from sa import sa_partition                      # noqa: E402
+from buckets import fm_partition_buckets          # noqa: E402
 
 TESTS = os.environ.get("FM_TESTS") or os.path.join(HERE, "..", "..", "tests", "fm")
 OUT = os.path.join(HERE, "results")
@@ -41,6 +42,10 @@ def fm_1(nl, rng):
 
 def fm_10(nl, rng):
     return fm_partition(nl, 10, rng)[0]
+
+
+def fmb_10(nl, rng):
+    return fm_partition_buckets(nl, 10, rng)[0]
 
 
 def sa_1(nl, rng):
@@ -60,6 +65,7 @@ def sa_10(nl, rng):
 METHODS = [
     ("FM, 1 start", fm_1, None),
     ("FM, 10 starts", fm_10, 1000),       # ~10x the 1-start time; too slow above 1000
+    ("FM+buckets, 10 starts", fmb_10, None),   # same moves as FM, 10 starts; faster
     ("SA, 1 run", sa_1, None),
     ("SA, 10 runs", sa_10, None),
 ]
@@ -96,7 +102,7 @@ def main():
 
     lines = [f"seeds {seeds}; cut = mean over seeds (best in brackets); time = mean seconds per run",
              "references: part12 cut 2, part40 cut 5", ""]
-    header = f"| {'netlist':<8} | {'cells':>5} |" + "".join(f" {name:^19} |" for name, _, _ in METHODS)
+    header = f"| {'netlist':<8} | {'cells':>5} |" + "".join(f" {name:^21} |" for name, _, _ in METHODS)
     lines += [header, "|" + "---|" * (2 + len(METHODS))]
     print("\n".join(lines))
 
@@ -105,13 +111,13 @@ def main():
         row = f"| {label:<8} | {nl.n:>5} |"
         for name, fn, limit in METHODS:
             if limit is not None and nl.n > limit:
-                row += f" {'-':^19} |"
+                row += f" {'-':^21} |"
                 continue
             runs = [run_one(fn, nl, s) for s in seeds]
             cuts = [c for c, _ in runs]
             secs = statistics.mean(t for _, t in runs)
             table[name][label] = (statistics.mean(cuts), secs)
-            row += f" {statistics.mean(cuts):>5.1f} ({min(cuts):>3}) {secs:>6.2f}s |"
+            row += f" {statistics.mean(cuts):>6.1f} ({min(cuts):>3}) {secs:>7.2f}s |"
         print(row, flush=True)
         lines.append(row)
 

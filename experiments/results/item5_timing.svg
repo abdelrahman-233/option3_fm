@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="sans-serif">
-<title>Time of one FM pass vs netlist size (scan for the best cell)</title>
+<title>Time of one FM pass vs netlist size: scan vs gain buckets</title>
 <rect width="760" height="440" fill="white"/>
-<text x="70" y="32" font-size="18" font-weight="bold">Time of one FM pass vs netlist size (scan for the best cell)</text>
+<text x="70" y="32" font-size="18" font-weight="bold">Time of one FM pass vs netlist size: scan vs gain buckets</text>
 <line x1="70" y1="380" x2="730" y2="380" stroke="#444"/>
 <line x1="70" y1="60" x2="70" y2="380" stroke="#444"/>
 <text x="400.0" y="425" font-size="13" text-anchor="middle">cells</text>
@@ -9,32 +9,43 @@
 <line x1="70" y1="380.0" x2="730" y2="380.0" stroke="#ddd"/>
 <text x="62" y="384.0" font-size="12" text-anchor="end">0</text>
 <line x1="70" y1="316.0" x2="730" y2="316.0" stroke="#ddd"/>
-<text x="62" y="320.0" font-size="12" text-anchor="end">0.24</text>
+<text x="62" y="320.0" font-size="12" text-anchor="end">1</text>
 <line x1="70" y1="252.0" x2="730" y2="252.0" stroke="#ddd"/>
-<text x="62" y="256.0" font-size="12" text-anchor="end">0.48</text>
+<text x="62" y="256.0" font-size="12" text-anchor="end">2</text>
 <line x1="70" y1="188.0" x2="730" y2="188.0" stroke="#ddd"/>
-<text x="62" y="192.0" font-size="12" text-anchor="end">0.72</text>
+<text x="62" y="192.0" font-size="12" text-anchor="end">3</text>
 <line x1="70" y1="124.0" x2="730" y2="124.0" stroke="#ddd"/>
-<text x="62" y="128.0" font-size="12" text-anchor="end">0.96</text>
+<text x="62" y="128.0" font-size="12" text-anchor="end">4</text>
 <line x1="70" y1="60.0" x2="730" y2="60.0" stroke="#ddd"/>
-<text x="62" y="64.0" font-size="12" text-anchor="end">1.2</text>
-<text x="730" y="52" font-size="12" text-anchor="end" fill="#555">overall growth: time ~ n^2.09 (n^2 expected for the scan)</text>
+<text x="62" y="64.0" font-size="12" text-anchor="end">5</text>
+<text x="730" y="52" font-size="12" text-anchor="end" fill="#555">overall growth: scan ~ n^2.07 (n^2 expected), buckets ~ n^1.20 (about n expected)</text>
 <text x="70.0" y="398" font-size="12" text-anchor="middle">250</text>
-<text x="164.3" y="398" font-size="12" text-anchor="middle">500</text>
-<text x="352.9" y="398" font-size="12" text-anchor="middle">1000</text>
-<text x="730.0" y="398" font-size="12" text-anchor="middle">2000</text>
-<polyline points="70.0,376.1 164.3,361.8 352.9,304.2 730.0,76.2" fill="none" stroke="#534AB7" stroke-width="2.5"/>
-<circle cx="70.0" cy="376.1" r="3.5" fill="#534AB7"/>
-<circle cx="164.3" cy="361.8" r="3.5" fill="#534AB7"/>
-<circle cx="352.9" cy="304.2" r="3.5" fill="#534AB7"/>
-<circle cx="730.0" cy="76.2" r="3.5" fill="#534AB7"/>
+<text x="114.0" y="398" font-size="12" text-anchor="middle">500</text>
+<text x="202.0" y="398" font-size="12" text-anchor="middle">1000</text>
+<text x="378.0" y="398" font-size="12" text-anchor="middle">2000</text>
+<text x="730.0" y="398" font-size="12" text-anchor="middle">4000</text>
+<polyline points="70.0,379.1 114.0,376.2 202.0,365.0 378.0,320.0 730.0,139.9" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="70.0" cy="379.1" r="3.5" fill="#534AB7"/>
+<circle cx="114.0" cy="376.2" r="3.5" fill="#534AB7"/>
+<circle cx="202.0" cy="365.0" r="3.5" fill="#534AB7"/>
+<circle cx="378.0" cy="320.0" r="3.5" fill="#534AB7"/>
+<circle cx="730.0" cy="139.9" r="3.5" fill="#534AB7"/>
 <line x1="560" y1="78" x2="585" y2="78" stroke="#534AB7" stroke-width="3"/>
-<text x="592" y="82" font-size="12">measured</text>
-<polyline points="70.0,376.1 164.3,364.3 352.9,317.3 730.0,129.3" fill="none" stroke="#0F6E56" stroke-width="2.5"/>
-<circle cx="70.0" cy="376.1" r="3.5" fill="#0F6E56"/>
-<circle cx="164.3" cy="364.3" r="3.5" fill="#0F6E56"/>
-<circle cx="352.9" cy="317.3" r="3.5" fill="#0F6E56"/>
-<circle cx="730.0" cy="129.3" r="3.5" fill="#0F6E56"/>
+<text x="592" y="82" font-size="12">n^2 from the first point</text>
+<polyline points="70.0,379.1 114.0,375.7 202.0,361.9 378.0,307.3 730.0,87.1" fill="none" stroke="#0F6E56" stroke-width="2.5"/>
+<circle cx="70.0" cy="379.1" r="3.5" fill="#0F6E56"/>
+<circle cx="114.0" cy="375.7" r="3.5" fill="#0F6E56"/>
+<circle cx="202.0" cy="361.9" r="3.5" fill="#0F6E56"/>
+<circle cx="378.0" cy="307.3" r="3.5" fill="#0F6E56"/>
+<circle cx="730.0" cy="87.1" r="3.5" fill="#0F6E56"/>
 <line x1="560" y1="96" x2="585" y2="96" stroke="#0F6E56" stroke-width="3"/>
-<text x="592" y="100" font-size="12">n^2 from the first point</text>
+<text x="592" y="100" font-size="12">scan (fm_pass)</text>
+<polyline points="70.0,379.9 114.0,379.7 202.0,379.4 378.0,378.7 730.0,376.7" fill="none" stroke="#D85A30" stroke-width="2.5"/>
+<circle cx="70.0" cy="379.9" r="3.5" fill="#D85A30"/>
+<circle cx="114.0" cy="379.7" r="3.5" fill="#D85A30"/>
+<circle cx="202.0" cy="379.4" r="3.5" fill="#D85A30"/>
+<circle cx="378.0" cy="378.7" r="3.5" fill="#D85A30"/>
+<circle cx="730.0" cy="376.7" r="3.5" fill="#D85A30"/>
+<line x1="560" y1="114" x2="585" y2="114" stroke="#D85A30" stroke-width="3"/>
+<text x="592" y="118" font-size="12">gain buckets</text>
 </svg>

@@ -38,20 +38,28 @@
 <circle cx="382.6" cy="299.6" r="3.5" fill="#0F6E56"/>
 <line x1="560" y1="96" x2="585" y2="96" stroke="#0F6E56" stroke-width="3"/>
 <text x="592" y="100" font-size="12">FM, 10 starts</text>
-<polyline points="70.0,354.4 122.1,355.1 208.9,318.8 382.6,299.6 730.0,222.8" fill="none" stroke="#D85A30" stroke-width="2.5"/>
+<polyline points="70.0,354.4 122.1,362.9 208.9,368.6 382.6,299.6 730.0,237.1" fill="none" stroke="#D85A30" stroke-width="2.5"/>
 <circle cx="70.0" cy="354.4" r="3.5" fill="#D85A30"/>
-<circle cx="122.1" cy="355.1" r="3.5" fill="#D85A30"/>
-<circle cx="208.9" cy="318.8" r="3.5" fill="#D85A30"/>
+<circle cx="122.1" cy="362.9" r="3.5" fill="#D85A30"/>
+<circle cx="208.9" cy="368.6" r="3.5" fill="#D85A30"/>
 <circle cx="382.6" cy="299.6" r="3.5" fill="#D85A30"/>
-<circle cx="730.0" cy="222.8" r="3.5" fill="#D85A30"/>
+<circle cx="730.0" cy="237.1" r="3.5" fill="#D85A30"/>
 <line x1="560" y1="114" x2="585" y2="114" stroke="#D85A30" stroke-width="3"/>
-<text x="592" y="118" font-size="12">SA, 1 run</text>
-<polyline points="70.0,354.4 122.1,362.9 208.9,365.1 382.6,331.6 730.0,271.9" fill="none" stroke="#185FA5" stroke-width="2.5"/>
+<text x="592" y="118" font-size="12">FM+buckets, 10 starts</text>
+<polyline points="70.0,354.4 122.1,355.1 208.9,318.8 382.6,299.6 730.0,222.8" fill="none" stroke="#185FA5" stroke-width="2.5"/>
 <circle cx="70.0" cy="354.4" r="3.5" fill="#185FA5"/>
-<circle cx="122.1" cy="362.9" r="3.5" fill="#185FA5"/>
-<circle cx="208.9" cy="365.1" r="3.5" fill="#185FA5"/>
-<circle cx="382.6" cy="331.6" r="3.5" fill="#185FA5"/>
-<circle cx="730.0" cy="271.9" r="3.5" fill="#185FA5"/>
+<circle cx="122.1" cy="355.1" r="3.5" fill="#185FA5"/>
+<circle cx="208.9" cy="318.8" r="3.5" fill="#185FA5"/>
+<circle cx="382.6" cy="299.6" r="3.5" fill="#185FA5"/>
+<circle cx="730.0" cy="222.8" r="3.5" fill="#185FA5"/>
 <line x1="560" y1="132" x2="585" y2="132" stroke="#185FA5" stroke-width="3"/>
-<text x="592" y="136" font-size="12">SA, 10 runs</text>
+<text x="592" y="136" font-size="12">SA, 1 run</text>
+<polyline points="70.0,354.4 122.1,362.9 208.9,365.1 382.6,331.6 730.0,271.9" fill="none" stroke="#993556" stroke-width="2.5"/>
+<circle cx="70.0" cy="354.4" r="3.5" fill="#993556"/>
+<circle cx="122.1" cy="362.9" r="3.5" fill="#993556"/>
+<circle cx="208.9" cy="365.1" r="3.5" fill="#993556"/>
+<circle cx="382.6" cy="331.6" r="3.5" fill="#993556"/>
+<circle cx="730.0" cy="271.9" r="3.5" fill="#993556"/>
+<line x1="560" y1="150" x2="585" y2="150" stroke="#993556" stroke-width="3"/>
+<text x="592" y="154" font-size="12">SA, 10 runs</text>
 </svg>

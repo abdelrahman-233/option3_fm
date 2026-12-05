@@ -1,7 +1,8 @@
 one fm_pass, best of 3 runs, generated netlists (seed 1)
-  cells    nets    pins   seconds  growth k
-    250     328    1078     0.015          
-    500     651    2163     0.068      2.21
-   1000    1314    4439     0.284      2.06
-   2000    2624    8928     1.139      2.00
-overall growth: time ~ n^2.09 (n^2 expected for the scan)
+  cells    nets    pins    scan s  growth k  bucket s  growth k
+    250     328    1078     0.015              0.0018          
+    500     651    2163     0.067      2.20    0.0041      1.14
+   1000    1314    4439     0.282      2.07    0.0091      1.17
+   2000    2624    8928     1.136      2.01    0.0209      1.19
+   4000    5267   17812     4.577      2.01    0.0512      1.29
+overall growth: scan ~ n^2.07 (n^2 expected), buckets ~ n^1.20 (about n expected)
